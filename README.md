@@ -1,2 +1,3 @@
-# brandnew-lp
-Landing page Brand New Agencia - V1 para aprovacao
+# Brand New Agência | Landing page V1
+
+Abrir `index.html`. Para publicar no GitHub Pages: Settings > Pages > Branch main / root.
